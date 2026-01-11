@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ramya | Karthick</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Dream Build Deliver<span>.</span></div>
+      <nav>
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#aboutme">About Me</a></li>
+          <li><a href="#journey">Learning JOurney</a></li>
+          <li><a href="#project">Projects</a></li>
+          <li><a href="#contactme">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="hero" id="hero">
+      <div class="overlay"></div>
+
+      <div class="hero-wrapper">
+        <div class="hero-image">
+          <img src="./assets/withoutbackround.png" alt="Person Image" />
+        </div>
+
+        <div class="hero-content">
+          <h1>HELLO I'M RAMYA</h1>
+
+          <p class="quote">
+            "I am passionate about problem solving and web development. I love
+            creating user-friendly websites and improving my technical skills."
+          </p>
+
+          <p class="role">I am intrested in <span class="auto-type"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="aboutme">
+      <div class="about-container">
+        <div class="about-text">
+          <h2>About Me<span>.</span></h2>
+
+          <p>
+            Hi, I’m Ramya. I am currently pursuing Web Development at the
+            Freshworks STS Software Academy, where I am learning full-stack
+            development, life skills, and English communication. After
+            completing my 12th standard, I learned about the Freshworks Software
+            Academy, which helps students build strong technical knowledge and
+            life skills. This opportunity motivated me to choose the academy to
+            develop my skills and prepare for a career in the technology field
+          </p>
+
+          <p>
+            I am a member of Code Casters, and my squad and I have worked on
+            many life skills projects, including squad power presentations and
+            workplace studies
+          </p>
+
+          <a
+            href="https://arjuna-project.github.io/Workplace_Study/"
+            target="_blank"
+            ><button class="btn">View</button></a
+          >
+        </div>
+
+        <div class="about-image">
+          <div class="image-box"></div>
+          <img src="./assets/Ramya_shrink.jpg" alt="About Image" />
+        </div>
+      </div>
+    </section>
+
+    <section class="journey" id="journey">
+      <h2 class="journey-title">My Learning Journey</h2>
+
+      <div class="timeline-wrapper">
+        <div class="timeline">
+          <div class="circle child1">75%</div>
+          <div class="circle child2">75%</div>
+          <div class="circle child3">50%</div>
+          <div class="circle child4">50%</div>
+        </div>
+
+        <div class="journey-cards">
+          <div class="journey-card">
+            <h4>Web Basics</h4>
+            <p>Started with HTML, CSS and layouts.</p>
+          </div>
+          <div class="journey-card">
+            <h4>JavaScript</h4>
+            <p>Worked with DOM and APIs.</p>
+          </div>
+          <div class="journey-card">
+            <h4>Backend & SQL</h4>
+            <p>Learned Python and databases.</p>
+          </div>
+          <div class="journey-card">
+            <h4>Full Stack</h4>
+            <p>Built and deployed projects.</p>
+          </div>
+        </div>
+
+        <div class="train-track">
+          <div class="train" id="train">
+            <i class="fa-solid fa-train"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="project">
+      <h2>My Projects</h2>
+
+      <div class="project-wrapper">
+        <div class="project-slider">
+          <div class="project-card" id="projectCard">
+            <div class="project-hover">
+              <h4 id="hoverTitle"></h4>
+              <a id="projectHoverLink" class="project-link" target="_blank"
+                ><i class="fa-solid fa-link"></i></a
+              >
+            </div>
+          </div>
+
+          <div class="controls">
+            <button onclick="prevProject()">&#10094;</button>
+            <button onclick="nextProject()">&#10095;</button>
+          </div>
+        </div>
+
+        <div class="project-info">
+          <h3 id="projectTitle"></h3>
+          <p id="projectDesc"></p>
+
+          <a id="projectBtn" class="project-btn" target="_blank">
+            View Project
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contactme">
+      <div class="contact-header">
+        <h2>Contact</h2>
+        <p>
+          Quisque eget nisl id nulla sagittis auctor quis id. Aliquam quis
+          vehicula enim, non aliquam risus.
+        </p>
+      </div>
+
+      <div class="contact-details">
+        <div class="detail-item">
+          <h4>Email</h4>
+          <p>ramyakarthick008@gmail.com</p>
+        </div>
+
+        <div class="detail-item">
+          <h4>Phone</h4>
+          <p>+91 7708706707</p>
+        </div>
+
+        <div class="detail-item">
+          <h4>Address</h4>
+          <p>Chennai, Tamil Nadu, India</p>
+        </div>
+      </div>
+
+      <div class="contact-box">
+        <form class="contact-form">
+          <div class="form-left">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+            <input type="text" placeholder="Your Phone" />
+          </div>
+
+          <div class="form-right">
+            <textarea placeholder="Your Message"></textarea>
+          </div>
+        </form>
+        <div class="Message">
+          <div>
+            <button class="send-btn">Send Message</button>
+          </div>
+          <div class="logo">
+            <div class="communication">
+              <a
+                href="https://www.linkedin.com/in/ramya-k-561a39378/"
+                target="_blank"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="https://www.instagram.com/"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="https://github.com/dashboard" target="_blank"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="footer">Copyright | Ramya.dev</div>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var num = document.querySelector(".auto-type");
+      let typed = new Typed(num, {
+        strings: [
+          "problem Solving",
+          "web developement",
+          "dancing",
+          "reading book",
+        ],
+        typeSpeed: 150,
+        backSpeed: 150,
+        loop: true,
+      });
+
+      const projects = [
+        {
+          title: "Beresin",
+          desc: "I replicated the Beresin website using HTML and CSS as a practice project. The website is based on a cleaning service that provides office cleaning, house cleaning, carpet cleaning, and kitchen cleaning. I recreated this layout to practice modern website structure, spacing, and responsive design",
+          bg: "./assets/beresin.avif",
+          link: "https://ramya51725.github.io/beresin_static/",
+        },
+        {
+          title: "Logo website",
+          desc: "I replicated a doctor-finding website using HTML and CSS as a practice project. The website helps users search and find doctors based on specialization, location, and availability. I recreated this layout to practice modern website structure, clean UI design, spacing, and responsive layouts",
+          bg: "./assets/logo.png",
+          link: "https://ramya51725.github.io/logo_static/",
+        },
+        {
+          title: "Quap",
+          desc: "QUAP stands for Quantitative Aptitude. This was my first static project after learning HTML and CSS. The website helps users learn quantitative aptitude by providing important topics, practice questions, and a formula sheet in one place. It makes learning aptitude easier and more organized. I was very excited while creating this project, as it helped me apply my basic web development skills in a real project.",
+          bg: "./assets/quap.png",
+          link: "https://ramya51725.github.io/beresin_static/",
+        },
+        {
+          title: "Fitzy",
+          desc: "FITZY is my full-stack fitness website project.Users can log in and calculate their BMI using height and weight.Based on BMI, the website provides exercise and diet plans.It includes three categories: Underweight, Normal, and Overweight.This project was built using HTML, CSS, JavaScript, and FastAPI",
+          bg: "./assets/fitzy.jpg",
+          link: "https://ramya51725.github.io/Static_Webpage/",
+        },
+      ];
+
+      let index = 0;
+
+      const card = document.getElementById("projectCard");
+      const title = document.getElementById("projectTitle");
+      const desc = document.getElementById("projectDesc");
+      const hoverTitle = document.getElementById("hoverTitle");
+      const projectBtn = document.getElementById("projectBtn");
+      const projectHoverLink = document.getElementById("projectHoverLink");
+
+      function showProject() {
+        const project = projects[index];
+
+        card.style.backgroundImage = `url(${project.bg})`;
+        title.textContent = project.title;
+        desc.textContent = project.desc;
+        hoverTitle.textContent = project.title;
+
+        projectBtn.setAttribute("href", project.link);
+        projectHoverLink.setAttribute("href", project.link);
+      }
+
+      function nextProject() {
+        index = (index + 1) % projects.length;
+        showProject();
+      }
+
+      function prevProject() {
+        index = (index - 1 + projects.length) % projects.length;
+        showProject();
+      }
+
+      showProject();
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const cards = document.querySelectorAll(".journey-card");
+        const train = document.getElementById("train");
+        const track = document.querySelector(".train-track");
+
+        let index = 0;
+        let direction = 1;
+        let isMoving = false;
+
+        function moveTrain() {
+          if (isMoving) return;
+          isMoving = true;
+
+          cards.forEach((card) => card.classList.remove("active"));
+
+          const card = cards[index];
+
+          const cardRect = card.getBoundingClientRect();
+          const trackRect = track.getBoundingClientRect();
+
+          const x = cardRect.left + cardRect.width / 2 - trackRect.left;
+
+          train.style.transform = `translateX(${x}px)`;
+        }
+
+        train.addEventListener("transitionend", () => {
+          cards[index].classList.add("active");
+
+          if (index === cards.length - 1) {
+            direction = -1;
+          } else if (index === 0) {
+            direction = 1;
+          }
+
+          index += direction;
+          isMoving = false;
+
+          setTimeout(moveTrain, 300);
+        });
+
+        moveTrain();
+      });
+    </script>
+  </body>
+</html>
